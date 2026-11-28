@@ -124,5 +124,6 @@ Each repo is a ready MCP setup, an agent skill and a small CLI that work through
 - [Maven](https://github.com/cotlet-connect/maven-mcp): connect Maven to Claude Code, ChatGPT and any AI agent (review applications to a cohort, write to the waitlist and drop-offs, put students in a sheet, find at-risk students after a session and check discount codes)
 - [Heartbeat](https://github.com/cotlet-connect/heartbeat-mcp): connect Heartbeat to Claude Code, ChatGPT and any AI agent (find members with failed payments, export only chosen members, list event RSVPs, spot members stuck in a course and re-engage inactive members)
 - [Demio](https://github.com/cotlet-connect/demio-mcp): connect Demio to Claude Code, ChatGPT and any AI agent (follow up with attendees and no-shows, send replays, put registrants in a sheet, report webinar numbers and flag events with low registrations)
+- [Aisle Planner](https://github.com/cotlet-connect/aisleplanner-mcp): connect Aisle Planner to Claude Code, ChatGPT and any AI agent (find unsigned proposals and contracts, list payments due and overdue, chase open questionnaires, list leads nobody answered, check budgets and timelines)
 
 More apps: https://cotlet.dev/integrations?utm_source=github&utm_medium=profile&utm_campaign=cotlet-connect
