@@ -126,6 +126,7 @@ Each repo is a ready MCP setup, an agent skill and a small CLI that work through
 - [Demio](https://github.com/cotlet-connect/demio-mcp): connect Demio to Claude Code, ChatGPT and any AI agent (follow up with attendees and no-shows, send replays, put registrants in a sheet, report webinar numbers and flag events with low registrations)
 - [Zenfolio](https://github.com/cotlet-connect/zenfolio-mcp): connect Zenfolio to Claude Code, ChatGPT and any AI agent (export all galleries before leaving, chase stuck orders, find galleries nobody bought from, check price lists and list self-fulfilled prints)
 - [GotPhoto](https://github.com/cotlet-connect/gotphoto-mcp): connect GotPhoto to Claude Code, ChatGPT and any AI agent (renew expired download links, check cart reminders per job, fix student data before export, check names lists and archive old jobs)
+- [Simple Booth](https://github.com/cotlet-connect/simplebooth-mcp): connect Simple Booth to Claude Code, ChatGPT and any AI agent (download guest data per event, list gallery links and privacy settings, check presets and data capture, find old events to archive and review devices)
 - [Aisle Planner](https://github.com/cotlet-connect/aisleplanner-mcp): connect Aisle Planner to Claude Code, ChatGPT and any AI agent (find unsigned proposals and contracts, list payments due and overdue, chase open questionnaires, list leads nobody answered, check budgets and timelines)
 
 More apps: https://cotlet.dev/integrations?utm_source=github&utm_medium=profile&utm_campaign=cotlet-connect
