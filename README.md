@@ -131,5 +131,6 @@ Each repo is a ready MCP setup, an agent skill and a small CLI that work through
 - [Simple Booth](https://github.com/cotlet-connect/simplebooth-mcp): connect Simple Booth to Claude Code, ChatGPT and any AI agent (download guest data per event, list gallery links and privacy settings, check presets and data capture, find old events to archive and review devices)
 - [Aisle Planner](https://github.com/cotlet-connect/aisleplanner-mcp): connect Aisle Planner to Claude Code, ChatGPT and any AI agent (find unsigned proposals and contracts, list payments due and overdue, chase open questionnaires, list leads nobody answered, check budgets and timelines)
 - [Floranext](https://github.com/cotlet-connect/floranext-mcp): connect Floranext to Claude Code, ChatGPT and any AI agent (plan tomorrow's deliveries by route, follow up wedding quotes, chase house accounts, check daily sales and sales tax, find low stock)
+- [DJ Intelligence](https://github.com/cotlet-connect/djintelligence-mcp): connect DJ Intelligence to Claude Code, ChatGPT and any AI agent (list unanswered inquiries, find planning forms not filled, chase unsigned contracts and deposits, show balances due, list quotes that did not book)
 
 More apps: https://cotlet.dev/integrations?utm_source=github&utm_medium=profile&utm_campaign=cotlet-connect
